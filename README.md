@@ -32,7 +32,7 @@ I am a medical doctor and Doctor of Public Health (DrPH) candidate at Universiti
 - **Bachelor of Medicine and Bachelor of Surgery (MBBCh)** — Tanta University, Egypt
 - **Occupational Health Doctor (OHD)** — Malaysia
 
-[View academic CV](CV.md)
+[View academic CV](CV.md) · [Download CV PDF](https://dzulhairy.github.io/dzulhairy/academic-cv.pdf) · [Academic website](https://dzulhairy.github.io/dzulhairy/) · [Digital business card](https://dzulhairy.github.io/dzulhairy/card.html)
 
 ## Research
 
