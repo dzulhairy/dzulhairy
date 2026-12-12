@@ -72,10 +72,19 @@ Ramlan, Dzul Hairy Mohd. (2024). *Trends and factors associated with tuberculosi
 ## Scientific meetings and recognition
 
 - 2026 — ISEE Asia & Western Pacific Chapter conference, Bangkok: accepted oral presentation.
-- 2026 — ECRD: third place, scientific poster presentation.
+- 2026 — Bronze Medalist, Full Research Poster Presentation, 3rd East Coast Research Day, 14–15 September, AC Hotel, Kuantan.
 - 2024 — First Prize — e-Poster Competition, Johor Public Health Symposium. Factors Associated with Tuberculosis-related Death during the Intensive Phase of Tuberculosis Treatment in Johor from 2013 to 2022.
-- 12th Johor Scientific Conference. Paper presenter · Holiday Villa, Johor Bahru.
+- 2023 (19–20 June) — 12th Johor Scientific Conference. Paper presenter · Holiday Villa, Johor Bahru.
 - 2025 — National Tuberculosis Seminar. Poster presenter · Auditorium Utama, Prime Minister’s Department.
+
+## Scientific poster
+
+P-04, ECRD 2026: Association Between Short-Term Ambient Air Pollution and Cardiorespiratory Hospital Admissions Among Older Adults: A Systematic Review.
+
+## Professional development
+
+- **Spatial Data Science: The New Frontier in Analytics** — Esri · 6-week MOOC · Completed 2 November 2026
+- **Strengthening Climate Resilience and Sustainability of Health Systems in the Western Pacific Region** — 15-hour course · Certificate of participation, 10 November 2026 · Attended at least 7 of 10 sessions and passed the final exam.
 
 ## Languages
 
