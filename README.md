@@ -2,6 +2,8 @@
 
 <img src="./assets/banner.svg" alt="Dr Dzul Hairy — Environmental Epidemiology, Public Health and Digital Health" width="100%">
 
+<img src="https://avatars.githubusercontent.com/u/178126212?v=4&s=180" width="110" alt="GitHub profile avatar">
+
 # Dr Dzul Hairy
 
 **Medical Doctor · Occupational Health Doctor · Doctor of Public Health Candidate**
@@ -14,11 +16,23 @@ MBBCh · MPH · OHD | Universiti Sains Malaysia (USM)
 [![Publications](https://img.shields.io/badge/Publications-Scientific_Research-17364D?style=flat-square)](#scientific-publications)
 [![Innovation](https://img.shields.io/badge/Innovation-Digital_Health-087F8C?style=flat-square)](#digital-health--open-source-projects)
 
+
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--0793--8291-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-0793-8291) [![OpenAlex](https://img.shields.io/badge/OpenAlex-Researcher-17364D?style=flat-square)](https://openalex.org/A5138478330) [![Academic CV](https://img.shields.io/badge/Academic-CV-087F8C?style=flat-square)](CV.md)
+
 </div>
 
 ## About me
 
 I am a medical doctor and Doctor of Public Health (DrPH) candidate at Universiti Sains Malaysia, with a focus on environmental epidemiology, occupational health, population health analytics and digital health innovation. My work connects epidemiological evidence with practical tools for clinical and public health decision-making.
+
+## Education & professional qualifications
+
+- **Doctor of Public Health (DrPH)** — Universiti Sains Malaysia, in progress
+- **Master of Public Health (MPH)** — Universiti Sains Malaysia
+- **Bachelor of Medicine and Bachelor of Surgery (MBBCh)** — Tanta University, Egypt
+- **Occupational Health Doctor (OHD)** — Malaysia
+
+[View academic CV](CV.md)
 
 ## Research
 
@@ -36,6 +50,12 @@ I am a medical doctor and Doctor of Public Health (DrPH) candidate at Universiti
 **Dzul Hairy Mohd Ramlan, Nik Rosmawati Nik Husain, Mohd Yusof Sidek & Lily Rafidah Mohamed Zaki. (2026).** Determinants of early tuberculosis-related death in southern Malaysia: implications for routine surveillance and early risk flagging. *Journal of Public Health.*
 
 [![DOI](https://img.shields.io/badge/DOI-10.1007%2Fs10389--026--02810--3-17364D?style=flat-square)](https://doi.org/10.1007/s10389-026-02810-3)
+
+[ResearchGate — article record](https://www.researchgate.net/publication/406944851_Determinants_of_early_tuberculosis-related_death_in_southern_Malaysia_implications_for_routine_surveillance_and_early_risk_flagging) · [Google Scholar — publication search](https://scholar.google.com/scholar?q=%22Dzul+Hairy+Mohd+Ramlan%22)
+
+### Academic thesis
+
+Ramlan, Dzul Hairy Mohd. (2024). *Trends and factors associated with tuberculosis-related mortality during the intensive phase of anti-tuberculosis treatment in Johor from 2013 to 2022*. Master’s thesis, Universiti Sains Malaysia. [Read repository record](https://eprints.usm.my/62562/).
 
 ## Conferences & recognition
 
