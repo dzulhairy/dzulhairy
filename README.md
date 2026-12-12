@@ -74,10 +74,18 @@ Ramlan, Dzul Hairy Mohd. (2024). *Trends and factors associated with tuberculosi
 | Year | Achievement |
 | --- | --- |
 | 2026 | Accepted oral presentation — ISEE Asia & Western Pacific Chapter conference, Bangkok, Thailand |
-| 2026 | Third place — ECRD scientific poster presentation |
+| 2026 | Bronze Medalist — Full Research Poster Presentation, 3rd East Coast Research Day, 14–15 September |
 | 2025 | Poster presenter — National Tuberculosis Seminar |
 | 2024 | First Prize — e-Poster Competition, Johor Public Health Symposium |
-| — | Paper presenter — 12th Johor Scientific Conference, Johor Bahru |
+| 2023 | Paper presenter — 12th Johor Scientific Conference, 19–20 June, Johor Bahru |
+
+## Scientific posters & professional development
+
+- **ECRD 2026, P-04:** Association Between Short-Term Ambient Air Pollution and Cardiorespiratory Hospital Admissions Among Older Adults: A Systematic Review.
+- **Esri:** Spatial Data Science: The New Frontier in Analytics (6-week MOOC; completed 2 November 2026).
+- **Climate and health:** Strengthening Climate Resilience and Sustainability of Health Systems in the Western Pacific Region (15-hour course; certificate of participation, 10 November 2026; final exam passed).
+
+[Scientific research gallery](https://dzulhairy.github.io/dzulhairy/#gallery)
 
 ## Digital health & open-source projects
 
