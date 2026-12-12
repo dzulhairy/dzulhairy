@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.svg" alt="Dr Dzul Hairy — Environmental Epidemiology, Public Health and Digital Health" width="100%">
 
-<img src="https://avatars.githubusercontent.com/u/178126212?v=4&s=180" width="110" alt="GitHub profile avatar">
+<img src="./docs/portrait.webp" width="150" alt="Professional portrait of Dr Dzul Hairy">
 
 # Dr Dzul Hairy
 
