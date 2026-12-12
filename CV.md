@@ -7,17 +7,45 @@ Malaysia
 
 [ORCID](https://orcid.org/0009-0001-0793-8291) · [OpenAlex](https://openalex.org/A5138478330) · [GitHub](https://github.com/dzulhairy)
 
+## Professional summary
+
+I am a medical doctor, Occupational Health Doctor and Doctor of Public Health candidate at Universiti Sains Malaysia, with over eight years of clinical and public health experience in Malaysia, as documented in my professional CV. My experience includes primary care leadership, district occupational and environmental health services, infectious disease control, outbreak response, health screening and vaccination programmes. My current research focuses on environmental epidemiology, population health forecasting and digital health innovation.
+
 ## Education
 
 | Qualification | Institution |
 | --- | --- |
-| Doctor of Public Health (DrPH), in progress | Universiti Sains Malaysia |
-| Master of Public Health (MPH) | Universiti Sains Malaysia |
-| Bachelor of Medicine and Bachelor of Surgery (MBBCh) | Tanta University, Egypt |
+| Doctor of Public Health (DrPH), Nov 2024–present | Universiti Sains Malaysia |
+| Master of Public Health (MPH), Oct 2023–Oct 2024 | Universiti Sains Malaysia |
+| Bachelor of Medicine and Bachelor of Surgery (MBBCh), Oct 2011–Oct 2016 | Tanta University, Egypt |
 
 ## Professional qualification
 
 - Occupational Health Doctor (OHD), Malaysia
+
+## Professional experience
+
+### Medical Officer in Charge
+**Klinik Kesihatan Pekan Air Panas, Segamat, Johor | Jul 2021 – Oct 2023**
+
+- Led clinic operations and served as vice chairman of the Clinic Advisory Panel.
+- Coordinated the National Health Screening Initiative (NHSI), PEKA B40 and district-wide COVID-19 vaccination programme.
+- Investigated and managed imported malaria cases; led local disaster preparedness.
+
+### Medical Officer in Charge — Occupational and Environmental Health Unit (KPAS)
+**Segamat District Health Office | Jul 2021 – Oct 2023**
+
+- Led district occupational and environmental health services.
+- Oversaw workplace health and safety programmes, environmental health surveillance and public health interventions.
+
+### Medical Officer — Primary Healthcare
+**Klinik Kesihatan Bekok, Segamat, Johor | Apr 2019 – Jul 2021**
+
+- Delivered comprehensive primary healthcare services in a rural setting.
+
+## Selected field placement
+
+District health placement, Besut (2026): outbreak investigation, communicable disease surveillance, dengue prevention, immunisation, food safety and emergency response training.
 
 ## Research interests
 
@@ -45,6 +73,17 @@ Ramlan, Dzul Hairy Mohd. (2024). *Trends and factors associated with tuberculosi
 
 - 2026 — ISEE Asia & Western Pacific Chapter conference, Bangkok: accepted oral presentation.
 - 2026 — ECRD: third place, scientific poster presentation.
+- 2024 — First Prize — e-Poster Competition, Johor Public Health Symposium. Factors Associated with Tuberculosis-related Death during the Intensive Phase of Tuberculosis Treatment in Johor from 2013 to 2022.
+- 12th Johor Scientific Conference. Paper presenter · Holiday Villa, Johor Bahru.
+- 2025 — National Tuberculosis Seminar. Poster presenter · Auditorium Utama, Prime Minister’s Department.
+
+## Languages
+
+Bahasa Melayu (native) · English (proficient) · Arabic (advanced)
+
+## Professional competencies
+
+Infectious disease management (TB, malaria, COVID-19), outbreak investigation, occupational and environmental health, programme planning (NHSI, PEKA B40, vaccination), public health reporting (MyTB, e-Notifikasi), leadership and team management.
 
 ## Selected digital projects
 
