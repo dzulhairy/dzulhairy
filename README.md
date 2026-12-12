@@ -27,12 +27,24 @@ I am a medical doctor and Doctor of Public Health (DrPH) candidate at Universiti
 
 ## Education & professional qualifications
 
-- **Doctor of Public Health (DrPH)** — Universiti Sains Malaysia, in progress
-- **Master of Public Health (MPH)** — Universiti Sains Malaysia
-- **Bachelor of Medicine and Bachelor of Surgery (MBBCh)** — Tanta University, Egypt
+- **Doctor of Public Health (DrPH)** — Universiti Sains Malaysia, Nov 2024–present
+- **Master of Public Health (MPH)** — Universiti Sains Malaysia, Oct 2023–Oct 2024
+- **Bachelor of Medicine and Bachelor of Surgery (MBBCh)** — Tanta University, Egypt, Oct 2011–Oct 2016
 - **Occupational Health Doctor (OHD)** — Malaysia
 
 [View academic CV](CV.md) · [Download CV PDF](https://dzulhairy.github.io/dzulhairy/academic-cv.pdf) · [Academic website](https://dzulhairy.github.io/dzulhairy/) · [Digital business card](https://dzulhairy.github.io/dzulhairy/card.html)
+
+## Professional experience
+
+| Role | Institution | Period |
+| --- | --- | --- |
+| Medical Officer in Charge | Klinik Kesihatan Pekan Air Panas, Segamat, Johor | Jul 2021 – Oct 2023 |
+| Medical Officer in Charge — Occupational and Environmental Health Unit (KPAS) | Segamat District Health Office | Jul 2021 – Oct 2023 |
+| Medical Officer — Primary Healthcare | Klinik Kesihatan Bekok, Segamat, Johor | Apr 2019 – Jul 2021 |
+
+**Languages:** Bahasa Melayu (native) · English (proficient) · Arabic (advanced)
+
+[Full professional experience and competencies](CV.md)
 
 ## Research
 
@@ -63,6 +75,9 @@ Ramlan, Dzul Hairy Mohd. (2024). *Trends and factors associated with tuberculosi
 | --- | --- |
 | 2026 | Accepted oral presentation — ISEE Asia & Western Pacific Chapter conference, Bangkok, Thailand |
 | 2026 | Third place — ECRD scientific poster presentation |
+| 2025 | Poster presenter — National Tuberculosis Seminar |
+| 2024 | First Prize — e-Poster Competition, Johor Public Health Symposium |
+| — | Paper presenter — 12th Johor Scientific Conference, Johor Bahru |
 
 ## Digital health & open-source projects
 
